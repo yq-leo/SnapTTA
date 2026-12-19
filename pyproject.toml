@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SnapTTA"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "open-clip-torch==2.24.0", "scikit-learn>=1.2"]
+
+[project.optional-dependencies]
+watt-otsu = ["scikit-image>=0.22"]
+
+[tool.setuptools.packages.find]
+include = ["snaptta", "snaptta.*"]
+namespaces = false
