@@ -29,7 +29,7 @@
 SnapTTA requires Python 3.10 or later and PyTorch 2.2 or later. Install the `SnapTTA` distribution from GitHub and import it as `snaptta` in Python.
 
 ```bash
-git clone https://github.com/yq-leo/vlm-tta.git snaptta
+git clone https://github.com/yq-leo/SnapTTA.git snaptta
 cd snaptta
 python -m pip install -e .
 ```
@@ -37,6 +37,8 @@ python -m pip install -e .
 ## Quick Start
 
 Each built-in method is a class derived from `TTAPipeline`, exposing a common interface. For example, applying TENT to CLIP with ViT-B/16 requires only a few lines:
+
+Save an image as `example.jpg` in your working directory, or replace that path below with the path to your own image. The first run downloads the pretrained CLIP weights and requires internet access.
 
 ```python
 import torch
